@@ -1,10 +1,10 @@
 {% extends 'base.html.twig' %}
 
 {% block title %}Mon CV{% endblock %}
+
 {% block body %}
-    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <nav class="center navbar  navbar-expand-lg bg-dark" data-bs-theme="dark">
         <div class="container-fluid">
-            <a class="navbar-brand" href="/">KOT Donovan</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -29,17 +29,83 @@
                         </div>
                     </li>
                 </ul>
- 
             </div>
         </div>
     </nav>
-        <p>
-        Je suis étudiant en BUT Réseaux et telecommunications.
-    </p>
-{% block footer %}
 
-<p>teteststst</p>
+    <main class="container cv-wrapper py-5">
+        <header class="mb-5">
+            <p class="font-monospace text-secondary small mb-1">~/cv</p>
+            <h1 class="h2 font-monospace mb-1">KOT Donovan</h1>
+            <p class="text-info font-monospace mb-3">Étudiant en BUT Réseaux et Télécommunications</p>
+            <p class="text-secondary">
+                desc
+            </p>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+                <a href="https://github.com/nrw-grqrydq" target="_blank" rel="noopener" class="btn btn-sm btn-outline-light font-monospace">GitHub</a>
+                <a href="mailto:donovan.kot@etu.univ-st-etienne.fr" class="btn btn-sm btn-outline-light font-monospace">Email</a>
+                <a href="#" class="btn btn-sm btn-outline-light font-monospace">LinkedIn</a>
+            </div>
+        </header>
+
+        <section class="mb-4">
+            <h2 class="h5 font-monospace border-bottom border-secondary-subtle pb-2 mb-3"># Compétences</h2>
+            <div class="cv-card rounded-3">
+                <div class="mb-2">
+                    <span class="small font-monospace text-secondary d-block mb-1">Réseaux</span>
+                    <span class="">TCP/IP</span>
+                   
+                </div>
+                <div class="mb-2">
+                    <span class="small font-monospace text-secondary d-block mb-1">Systèmes &amp; Sécurité</span>
+                    <span class="">Linux</span>
+                </div>
+                <div>
+                    <span class="small font-monospace text-secondary d-block mb-1">Développement</span>
+                    <span class="">Python</span>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5 font-monospace border-bottom border-secondary-subtle pb-2 mb-3"># Projets &amp; SAÉ</h2>
+            <div class="cv-card rounded-3 p-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <strong class="font-monospace">SAÉ 1.04 E-Portfolio</strong>
+                    <span class="badge bg-dark border border-secondary-subtle font-monospace">2026</span>
+                </div>
+                <p class="small text-secondary mb-0">
+                    Développement d'un portfolio Symfony.
+                </p>
+            </div>
+
+            <div class="cv-card rounded-3 p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <strong class="font-monospace">SAÉ 1.03 </strong>
+                    <span class="badge bg-dark border border-secondary-subtle font-monospace">2025</span>
+                </div>
+                <p class="small text-secondary mb-0">
+                    eee
+                </p>
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="h5 font-monospace border-bottom border-secondary-subtle pb-2 mb-3"># Langues &amp; Certifications</h2>
+            <div class="cv-card rounded-3 p-3 small text-secondary">
+                <ul class="mb-0 ps-3">
+                    <li><strong class="text-light">Français :</strong> Langue maternelle</li>
+                    <li><strong class="text-light">Anglais :</strong> Niveau B2</li>
+                    <li><strong class="text-light">Certifications :</strong> Introduction à la Cybersécurité (Cisco)</li>
+                </ul>
+            </div>
+        </section>
+
+        {% block footer %}
+        <footer class="border-top border-secondary-subtle pt-3 mt-5 d-flex justify-content-between small font-monospace text-secondary">
+            <span>KOT Donovan</span>
+        </footer>
+        {% endblock %}
+    </main>
 {% endblock %}
-
-{% endblock %}
-
