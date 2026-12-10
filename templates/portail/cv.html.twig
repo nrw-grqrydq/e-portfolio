@@ -3,29 +3,31 @@
 {% block title %}Mon CV{% endblock %}
 
 {% block body %}
+<div class="d-flex flex-column min-vh-100">
     <nav class="navbar lg:navbar-expand bg-2" data-bs-theme="dark">
-    <div class="container-fluid">
-        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon" aria-hidden="true"></span>
-        </button>
-        <dialog class="drawer drawer-end" id="navbarColor02" aria-labelledby="navbarColor02Label">
-        <div class="drawer-body">
-            <ul class="nav navbar-nav mx-auto">
-            <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="/">Accueil</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link active" href="#">CV</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="/apropos">A propos</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="/portfolio"></a>
-            </li>
+        <div class="container-fluid">
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarColor02" aria-labelledby="navbarColor02Label">
+                <div class="drawer-body">
+                    <ul class="nav navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="/">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">CV</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/apropos">A propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/portfolio"></a>
+                        </li>
+                </div>
+            </dialog>
         </div>
-        </dialog>
-    </div>
     </nav>
 
     <main class="container cv-wrapper py-5">
@@ -34,11 +36,14 @@
             <h1 class="h2 font-monospace mb-1">KOT Donovan</h1>
             <p class="text-info font-monospace mb-3">Étudiant en BUT Réseaux et Télécommunications</p>
             <p class="text-secondary">
-                Étudiant en première année de BUT R&amp;T, passionné par l'administration systèmes et réseaux, la cybersécurité et le développement web.
+                Étudiant en première année de BUT R&amp;T, passionné par l'administration systèmes et réseaux, la
+                cybersécurité et le développement web.
             </p>
             <div class="d-flex flex-wrap gap-2 mt-3">
-                <a href="https://github.com/nrw-grqrydq" target="_blank" rel="noopener" class="btn btn-sm btn-outline-light font-monospace">GitHub</a>
-                <a href="mailto:donovan.kot@etu.univ-st-etienne.fr" class="btn btn-sm btn-outline-light font-monospace">Email</a>
+                <a href="https://github.com/nrw-grqrydq" target="_blank" rel="noopener"
+                    class="btn btn-sm btn-outline-light font-monospace">GitHub</a>
+                <a href="mailto:donovan.kot@etu.univ-st-etienne.fr"
+                    class="btn btn-sm btn-outline-light font-monospace">Email</a>
                 <a href="#" class="btn btn-sm btn-outline-light font-monospace">LinkedIn</a>
             </div>
         </header>
@@ -49,8 +54,14 @@
                 <div class="mb-3">
                     <span class="small font-monospace text-secondary d-block mb-2">Réseaux</span>
                     <div class="d-flex flex-wrap gap-2">
-                        <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2 d-inline-flex align-items-center gap-2 fw-normal">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="2" y="3" width="20" height="6" rx="1.5"/><rect x="2" y="15" width="20" height="6" rx="1.5"/><path d="M12 9v6"/></svg>
+                        <span
+                            class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2 d-inline-flex align-items-center gap-2 fw-normal">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8"
+                                stroke-width="2">
+                                <rect x="2" y="3" width="20" height="6" rx="1.5" />
+                                <rect x="2" y="15" width="20" height="6" rx="1.5" />
+                                <path d="M12 9v6" />
+                            </svg>
                             <span>TCP/IP</span>
                         </span>
                     </div>
@@ -58,8 +69,17 @@
                 <div class="mb-3">
                     <span class="small font-monospace text-secondary d-block mb-2">Systèmes &amp; Sécurité</span>
                     <div class="d-flex flex-wrap gap-2">
-                        <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2 d-inline-flex align-items-center gap-2 fw-normal">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2c-2.5 0-4 2-4 5 0 1.8-.8 3.2-1.8 4.8-.9 1.4-1.2 3.2-.2 4.7.8 1.2 2.2 1.8 3.5 2-.5.6-.5 1.5.5 1.5h4c1 0 1-.9.5-1.5 1.3-.2 2.7-.8 3.5-2 1-1.5.7-3.3-.2-4.7-1-1.6-1.8-3-1.8-4.8 0-3-1.5-5-4-5z" fill="#e4e4e7"/><path d="M9.5 9.5c.8.8 4.2.8 5 0-.6 1.2-1.5 1.8-2.5 1.8s-1.9-.6-2.5-1.8z" fill="#f59e0b"/><circle cx="10.3" cy="7.2" r="0.9" fill="#18181b"/><circle cx="13.7" cy="7.2" r="0.9" fill="#18181b"/></svg>
+                        <span
+                            class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2 d-inline-flex align-items-center gap-2 fw-normal">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 2c-2.5 0-4 2-4 5 0 1.8-.8 3.2-1.8 4.8-.9 1.4-1.2 3.2-.2 4.7.8 1.2 2.2 1.8 3.5 2-.5.6-.5 1.5.5 1.5h4c1 0 1-.9.5-1.5 1.3-.2 2.7-.8 3.5-2 1-1.5.7-3.3-.2-4.7-1-1.6-1.8-3-1.8-4.8 0-3-1.5-5-4-5z"
+                                    fill="#e4e4e7" />
+                                <path d="M9.5 9.5c.8.8 4.2.8 5 0-.6 1.2-1.5 1.8-2.5 1.8s-1.9-.6-2.5-1.8z"
+                                    fill="#f59e0b" />
+                                <circle cx="10.3" cy="7.2" r="0.9" fill="#18181b" />
+                                <circle cx="13.7" cy="7.2" r="0.9" fill="#18181b" />
+                            </svg>
                             <span>Linux</span>
                         </span>
                     </div>
@@ -67,8 +87,16 @@
                 <div>
                     <span class="small font-monospace text-secondary d-block mb-2">Développement</span>
                     <div class="d-flex flex-wrap gap-2">
-                        <span class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2 d-inline-flex align-items-center gap-2 fw-normal">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8v1.9h4v.6H6.5S4 6 4 9.9c0 3.9 2.2 3.8 2.2 3.8h1.3v-1.8s-.1-2.2 2.1-2.2h3.7s2.1 0 2.1-2V4.1S15.7 2 11.9 2zm-2 1.2a.7.7 0 1 1 0 1.4.7.7 0 0 1 0-1.4z" fill="#3776AB"/><path d="M12.1 22c4.1 0 3.8-1.8 3.8-1.8v-1.9h-4v-.6h5.6s2.5.3 2.5-3.6c0-3.9-2.2-3.8-2.2-3.8h-1.3v1.8s.1 2.2-2.1 2.2h-3.7s-2.1 0-2.1 2v3.6S8.3 22 12.1 22zm2-1.2a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4z" fill="#FFD43B"/></svg>
+                        <span
+                            class="badge rounded-pill bg-dark border border-secondary-subtle px-3 py-2 d-inline-flex align-items-center gap-2 fw-normal">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8v1.9h4v.6H6.5S4 6 4 9.9c0 3.9 2.2 3.8 2.2 3.8h1.3v-1.8s-.1-2.2 2.1-2.2h3.7s2.1 0 2.1-2V4.1S15.7 2 11.9 2zm-2 1.2a.7.7 0 1 1 0 1.4.7.7 0 0 1 0-1.4z"
+                                    fill="#3776AB" />
+                                <path
+                                    d="M12.1 22c4.1 0 3.8-1.8 3.8-1.8v-1.9h-4v-.6h5.6s2.5.3 2.5-3.6c0-3.9-2.2-3.8-2.2-3.8h-1.3v1.8s.1 2.2-2.1 2.2h-3.7s-2.1 0-2.1 2v3.6S8.3 22 12.1 22zm2-1.2a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4z"
+                                    fill="#FFD43B" />
+                            </svg>
                             <span>Python</span>
                         </span>
                     </div>
@@ -81,7 +109,7 @@
             <div class="cv-card rounded-3 p-3 mb-2">
                 <div class="d-flex justify-content-between align-items-center mb-1">
                     <strong class="font-monospace">BUT Réseaux &amp; Télécommunications</strong>
-                    <span >2026 – Présent</span>
+                    <span>2026 – Présent</span>
                 </div>
                 <p class="small text-secondary mb-0">
                     IUT de Roanne, Université Jean Monnet.
@@ -117,26 +145,32 @@
                     <span>2026</span>
                 </div>
                 <p class="small text-secondary mb-0">
-                    Découverte d'un dispositif de transmission, mesures physiques sur câbles et qualification de liaisons.
+                    Découverte d'un dispositif de transmission, mesures physiques sur câbles et qualification de
+                    liaisons.
                 </p>
             </div>
         </section>
 
         <section class="mb-4">
-            <h2 class="h5 font-monospace border-bottom border-secondary-subtle pb-2 mb-3"># Langues &amp; Certifications</h2>
+            <h2 class="h5 font-monospace border-bottom border-secondary-subtle pb-2 mb-3"># Langues &amp; Certifications
+            </h2>
             <div class="cv-card rounded-3 p-3 small text-secondary">
                 <ul class="mb-0 ps-3">
                     <li><strong class="text-light">Français :</strong> Langue maternelle</li>
                     <li><strong class="text-light">Anglais :</strong> Niveau B2</li>
-                    <li><strong class="text-light">Certifications :</strong> Introduction à la Cybersécurité (Cisco)</li>
+                    <li><strong class="text-light">Certifications :</strong> Introduction à la Cybersécurité (Cisco)
+                    </li>
                 </ul>
             </div>
         </section>
-
-        {% block footer %}
-        <footer class="border-top border-secondary-subtle pt-3 mt-5 d-flex justify-content-between small font-monospace text-secondary">
-            <span>KOT Donovan</span>
-        </footer>
-        {% endblock %}
     </main>
+    {% block footer %}
+    <footer class="mt-auto py-4 text-center small text-secondary">
+        <span>&copy; 2026 KOT Donovan, Tous droits réservés</span>
+        <span class="mx-1">&bull;</span>
+        <a href="https://github.com/nrw-grqrydq/e-portfolio" target="_blank" rel="noopener" class="text-secondary">code
+            source</a>
+    </footer>
+    {% endblock %}
+</div>
 {% endblock %}
