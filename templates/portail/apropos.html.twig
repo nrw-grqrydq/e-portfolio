@@ -3,38 +3,40 @@
 {% block title %}Mon CV{% endblock %}
 
 {% block body %}
+<div class="d-flex flex-column min-vh-100">
     <nav class="navbar lg:navbar-expand bg-2" data-bs-theme="dark">
-    <div class="container-fluid">
-        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon" aria-hidden="true"></span>
-        </button>
-        <dialog class="drawer drawer-end" id="navbarColor02" aria-labelledby="navbarColor02Label">
-        <div class="drawer-body">
-            <ul class="nav navbar-nav mx-auto">
-            <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="/">Accueil</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="/cv">CV</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link active" href="#">A propos</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="/portfolio">Jsp</a>
-            </li>
+        <div class="container-fluid">
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarColor02" aria-labelledby="navbarColor02Label">
+                <div class="drawer-body">
+                    <ul class="nav navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="/">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/cv">CV</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">A propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/portfolio">Jsp</a>
+                        </li>
+                </div>
+            </dialog>
         </div>
-        </dialog>
-    </div>
     </nav>
 
-    <main class="container cv-wrapper py-5">
-        <header class="mb-5">
-            <p class="font-monospace text-secondary small mb-1">~/apropos</p>
-        {% block footer %}
-        <footer class="border-top border-secondary-subtle pt-3 mt-5 d-flex justify-content-between small font-monospace text-secondary">
-            <span>KOT Donovan</span>
-        </footer>
-        {% endblock %}
-    </main>
+    {% block footer %}
+    <footer class="mt-auto py-4 text-center small text-secondary">
+        <span>&copy; 2026 KOT Donovan, Tous droits réservés</span>
+        <span class="mx-1">&bull;</span>
+        <a href="https://github.com/nrw-grqrydq/e-portfolio" target="_blank" rel="noopener" class="text-secondary">code
+            source</a>
+    </footer>
+    {% endblock %}
+</div>
 {% endblock %}
