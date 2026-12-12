@@ -6,6 +6,7 @@
         <title>{% block title %}KOT Donovan — Portfolio{% endblock %}</title>
 
         {% block stylesheets %}
+            <link rel="stylesheet" href="{{ asset('styles/app.css') }}">
             <link rel="stylesheet" href="https://bootswatch.com/6/solar/bootstrap.min.css">
         {% endblock %}
 
@@ -37,6 +38,11 @@
                             <a class="nav-link{% if current_route == 'app_apropos' %} active{% endif %}"
                                {% if current_route == 'app_apropos' %}aria-current="page"{% endif %}
                                href="{{ path('app_apropos') }}">À propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link{% if current_route == 'app_competences' %} active{% endif %}"
+                                {% if current_route == 'app_competences' %}aria-current="page"{% endif %}
+                                href="{{ path('app_competences') }}">Compétences</a>
                         </li>
                     </ul>
                 </div>
