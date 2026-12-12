@@ -1,0 +1,85 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{title}}{% endblock %}
+
+{% block body %}
+    <div class="competences-page mx-auto">
+        <header class="mb-4">
+            <p class="font-monospace text-info small mb-1">~/competences</p>
+            <h1 class="display-6 fw-bold mb-3">Mes compétences</h1>
+            <p class="text-secondary mb-0">
+                Mes compétences que je développe en BUT Réseaux &amp; Télécommunications.
+            </p>
+        </header>
+
+        <div class="d-flex flex-column gap-3">
+            <a href="{{ path('app_rt1') }}" class="competence-card competence-card--reseaux">
+                <div class="competence-card__content">
+                    <div class="competence-card__accent" aria-hidden="true"></div>
+                    <h2 class="competence-card__title">Réseaux</h2>
+                    <p class="competence-card__description">
+                        Comprendre les bases des réseaux et des protocoles de communication.
+                    </p>
+                    <p class="competence-card__detail">
+                        Découverte de TCP/IP et des supports de transmission, avec des mesures et la qualification de liaisons.
+                    </p>
+                    <div class="competence-card__tags" aria-label="Technologies et domaines">
+                        <span class="competence-card__tag">TCP/IP</span>
+                        <span class="competence-card__tag">Transmission</span>
+                    </div>
+                    <span class="competence-card__link">Découvrir cette compétence <span aria-hidden="true">→</span></span>
+                </div>
+                <div class="competence-card__visual" aria-hidden="true">
+                    <span class="competence-card__visual-label">01</span>
+                    <span class="competence-card__visual-mark">R&amp;T</span>
+                </div>
+            </a>
+
+            <a href="{{ path('app_rt2') }}" class="competence-card competence-card--systemes-securite">
+                <div class="competence-card__content">
+                    <div class="competence-card__accent" aria-hidden="true"></div>
+                    <h2 class="competence-card__title">Systèmes &amp; sécurité</h2>
+                    <p class="competence-card__description">
+                        Découvrir l’administration des systèmes et les fondamentaux de la cybersécurité.
+                    </p>
+                    <p class="competence-card__detail">
+                        Pratique de Linux et sensibilisation à la cybersécurité, notamment avec la certification d’introduction Cisco.
+                    </p>
+                    <div class="competence-card__tags" aria-label="Technologies et domaines">
+                        <span class="competence-card__tag">Linux</span>
+                        <span class="competence-card__tag">Cybersécurité</span>
+                    </div>
+                    <span class="competence-card__link">Découvrir cette compétence <span aria-hidden="true">→</span></span>
+                </div>
+                <div class="competence-card__visual" aria-hidden="true">
+                    <span class="competence-card__visual-label">02</span>
+                    <span class="competence-card__visual-mark">Linux</span>
+                </div>
+            </a>
+
+            <a href="{{ path('app_rt3') }}" class="competence-card competence-card--developpement">
+                <div class="competence-card__content">
+                    <div class="competence-card__accent" aria-hidden="true"></div>
+                    <h2 class="competence-card__title">Développement</h2>
+                    <p class="competence-card__description">
+                        Créer des projets avec la programmation et le développement web.
+                    </p>
+                    <p class="competence-card__detail">
+                        Utilisation de Python et réalisation de ce portfolio avec Symfony, Twig et Bootstrap.
+                    </p>
+                    <div class="competence-card__tags" aria-label="Technologies et domaines">
+                        <span class="competence-card__tag">Python</span>
+                        <span class="competence-card__tag">Symfony</span>
+                        <span class="competence-card__tag">Twig</span>
+                        <span class="competence-card__tag">Bootstrap</span>
+                    </div>
+                    <span class="competence-card__link">Découvrir cette compétence <span aria-hidden="true">→</span></span>
+                </div>
+                <div class="competence-card__visual" aria-hidden="true">
+                    <span class="competence-card__visual-label">03</span>
+                    <span class="competence-card__visual-mark">&lt;/&gt;</span>
+                </div>
+            </a>
+        </div>
+    </div>
+{% endblock %}
