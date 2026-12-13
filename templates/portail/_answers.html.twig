@@ -1,0 +1,17 @@
+<dl class="answers">
+    {% for question in questions %}
+        <div class="entry">
+            <dt class="entry__label">{{ question.title }}</dt>
+            <dd>
+                {% if question.answer %}
+                    {% set text = app.request.locale == 'fr' ? question.answer : question.answer|trans %}
+                    {% for paragraph in text|split("\n") %}
+                        <p>{{ paragraph }}</p>
+                    {% endfor %}
+                {% else %}
+                    <p class="is-prompt"><em>{{ 'À compléter'|trans }}</em> {{ question.prompt }}</p>
+                {% endif %}
+            </dd>
+        </div>
+    {% endfor %}
+</dl>

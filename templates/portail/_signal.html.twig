@@ -1,0 +1,22 @@
+{% set compact = compact ?? false %}
+{% set decimals = level == level|round ? 0 : 1 %}
+{% set value = level|number_format(decimals, app.request.locale == 'fr' ? ',' : '.') %}
+
+<span class="signal{{ compact ? ' signal--compact' }}">
+    {% if level %}
+        <span class="{{ compact ? 'visually-hidden' : 'signal__value' }}">{{ '%level% sur 4'|trans({'%level%': value}) }}</span>
+    {% else %}
+        <span class="is-prompt">{{ prompt }}</span>
+    {% endif %}
+    <span class="signal__bars" aria-hidden="true">
+        {% for bar in 1..4 %}
+            <span class="signal__bar" style="--fill: {{ ((level - bar + 1) * 100)|round }}%"></span>
+        {% endfor %}
+    </span>
+    {% if not compact %}
+        <span class="signal__scale" aria-hidden="true">
+            <span>1 {{ 'Débutant'|trans }}</span>
+            <span>4 {{ 'Autonome'|trans }}</span>
+        </span>
+    {% endif %}
+</span>

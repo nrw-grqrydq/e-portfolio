@@ -1,0 +1,30 @@
+{% extends 'portail/rt.html.twig' %}
+
+
+{% set acs = {
+    'AC13.01': {
+        ressource: "R1.01b, R1.02, R1.03, R1.07, R1.08",
+        preuves: [
+            { image: 'r101b.png' },
+        ],
+        experience: "Analyse de trame avec Wireshark (R1.01b).",
+        sentiments: "J’ai bien aimé voir ce qui circule vraiment sur le réseau pendant un simple ping.",
+        evaluation: "J’ai réussi à isoler le ping entre les deux machines. La capture contenait des milliers de trames, et le filtre n’a gardé que les huit qui m’intéressaient.",
+        analyse: "J’ai filtré sur les adresses IP source et destination, avec ip.src et ip.dst. Chaque requête ICMP reçoit sa réponse, donc les deux machines communiquent bien.",
+        conclusion: "Je sais capturer du trafic, le filtrer et vérifier que deux machines communiquent.",
+        plan_action: "Analyser d’autres protocoles, comme ARP, DNS et HTTP.",
+    },
+    'AC13.03': {
+        ressource: "R1.07",
+        preuves: [
+            { image: 'trialg.png' },
+            { image: 'tri.png' },
+        ],
+        experience: "J’ai traduit l’algorithme du tri à bulles en langage C (R1.07).",
+        sentiments: "J’ai trouvé la traduction plutôt simple, car le C suit presque l’algorithme ligne par ligne.",
+        evaluation: "J’ai réussi à garder la même structure que l’algorithme, avec les deux boucles et l’échange. Les pointeurs m’ont demandé plus de réflexion.",
+        analyse: "Le C demande des détails que l’algorithme ne donne pas. La taille n est un paramètre, car une fonction C ne connaît pas la longueur du tableau. Le booléen devient un entier, 0 ou 1. La fonction d’échange reçoit les adresses des deux cases, sinon elle ne modifierait que des copies.",
+        conclusion: "Je sais traduire un algorithme en C et l’adapter aux contraintes du langage.",
+        plan_action: "Utiliser le paramètre asc, pas encore exploité, pour trier aussi dans l’ordre décroissant.",
+    },
+} %}

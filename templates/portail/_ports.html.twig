@@ -1,0 +1,32 @@
+{#
+    One switch module: a port per learning outcome (AC), a cable for each documented one.
+    competence: as returned by PortailController::getCompetences()
+#}
+{% set pitch = 36 %}
+
+<div class="ports">
+    <div class="ports__plate">
+        <span class="ports__range">{{ competence.ac|keys|first }}–{{ competence.ac|keys|last }}</span>
+        <div class="ports__row">
+            {% for code, ac in competence.ac %}
+                {% if competence.documented[code] is not defined %}
+                    <span class="port"></span>
+                {% else %}
+                    {% set label = code ~ ' ' ~ ac.titre|trans %}
+                    <a class="port is-plugged" href="{{ path('app_' ~ competence.id) }}#{{ code }}" title="{{ label }}" aria-label="{{ label }}"></a>
+                {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+    <svg class="ports__cables" viewBox="0 0 216 72" aria-hidden="true" focusable="false">
+        {% for code in competence.ac|keys %}
+            {% if competence.documented[code] is defined %}
+                {% set x = (loop.index - 0.5) * pitch %}
+                <path class="ports__cable" d="M{{ x }} 0C{{ x }} 38 7 26 7 62" pathLength="1"/>
+            {% endif %}
+        {% endfor %}
+        {% if competence.documented %}
+            <circle class="ports__end" cx="7" cy="64" r="7"/>
+        {% endif %}
+    </svg>
+</div>

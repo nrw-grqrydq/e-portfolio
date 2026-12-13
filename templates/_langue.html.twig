@@ -1,0 +1,35 @@
+{% set route = app.request.attributes.get('_route') %}
+{% set params = app.request.attributes.get('_route_params') ?? {} %}
+{% if app.request.locale == 'fr' %}
+    <a
+        class="language-switch"
+        href="{{ path(route, params|merge({'_locale': 'en'})) }}"
+        hreflang="en"
+        lang="en"
+        aria-label="Switch to English"
+        title="Switch to English"
+    >
+        <svg aria-hidden="true" focusable="false" width="24" height="16" viewBox="0 0 60 40">
+            <path fill="#012169" d="M0 0h60v40H0z"/>
+            <path stroke="#fff" stroke-width="8" d="m0 0 60 40M60 0 0 40"/>
+            <path stroke="#c8102e" stroke-width="3" d="m0 0 60 40M60 0 0 40"/>
+            <path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/>
+            <path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/>
+        </svg>
+    </a>
+{% else %}
+    <a
+        class="language-switch"
+        href="{{ path(route, params|merge({'_locale': 'fr'})) }}"
+        hreflang="fr"
+        lang="fr"
+        aria-label="Passer en français"
+        title="Passer en français"
+    >
+        <svg aria-hidden="true" focusable="false" width="24" height="16" viewBox="0 0 60 40">
+            <path fill="#002654" d="M0 0h20v40H0z"/>
+            <path fill="#fff" d="M20 0h20v40H20z"/>
+            <path fill="#ce1126" d="M40 0h20v40H40z"/>
+        </svg>
+    </a>
+{% endif %}

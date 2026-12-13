@@ -1,0 +1,60 @@
+<details class="accordion-item outcome" name="acs">
+    <summary class="accordion-header outcome__summary">
+        <span class="port is-plugged" aria-hidden="true"></span>
+        <strong class="outcome__code">{{ code }}</strong>
+        <span class="outcome__title">{{ ac.titre|trans }}</span>
+        {% if ac.auto_evaluation ?? null %}
+            {% include 'portail/_signal.html.twig' with { level: ac.auto_evaluation, compact: true } only %}
+        {% endif %}
+        <svg class="accordion-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m2 5 6 6 6-6"/>
+        </svg>
+    </summary>
+
+    <div class="accordion-body outcome__content stack">
+        <span class="outcome__anchor" id="{{ code }}"></span>
+        {% if ac.preuves ?? null %}
+            <div class="evidence{{ ac.preuves|length > 1 ? ' evidence--multiple' }}">
+                {% for preuve in ac.preuves %}
+                    {% set image = asset('images/portfolio/' ~ preuve.image) %}
+                    <figure>
+                        <a href="{{ image }}" target="_blank" aria-label="{{ 'Agrandir l’image'|trans }}">
+                            <img src="{{ image }}" alt="" loading="lazy" decoding="async">
+                            <svg class="evidence__zoom" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <circle cx="10.5" cy="10.5" r="6.5"/>
+                                <path d="m15.5 15.5 5 5M10.5 8v5M8 10.5h5"/>
+                            </svg>
+                        </a>
+                    </figure>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <div class="row g-7">
+            <section class="md:col-6">
+                <h3>{{ 'Mon auto-évaluation'|trans }}</h3>
+                {% include 'portail/_signal.html.twig' with {
+                    level: ac.auto_evaluation ?? null,
+                    prompt: 'Où en suis-je sur cet AC ?'|trans
+                } only %}
+            </section>
+
+            <section class="md:col-6">
+                <h3>{{ 'Ressource / SAE'|trans }}</h3>
+                <p>{{ (ac.ressource ?? null) ?: 'À renseigner'|trans }}</p>
+            </section>
+        </div>
+
+        <section>
+            <h3>{{ 'Mon analyse réflexive'|trans }}</h3>
+            {% include 'portail/_answers.html.twig' with { questions: [
+                { title: 'La situation'|trans, prompt: 'Qu’ai-je fait et dans quel cadre ?'|trans, answer: ac.experience ?? null },
+                { title: 'Mon ressenti'|trans, prompt: 'Comment ai-je vécu cette activité ?'|trans, answer: ac.sentiments ?? null },
+                { title: 'Ce qui a marché'|trans, prompt: 'Qu’est-ce qui a bien ou moins bien fonctionné ?'|trans, answer: ac.evaluation ?? null },
+                { title: 'Mon analyse'|trans, prompt: 'Quelles connaissances, méthodes et quels outils ai-je mobilisés ?'|trans, answer: ac.analyse ?? null },
+                { title: 'Ce que j’en retiens'|trans, prompt: 'Qu’ai-je appris et que puis-je réutiliser ailleurs ?'|trans, answer: ac.conclusion ?? null },
+                { title: 'Ma prochaine étape'|trans, prompt: 'Comment vais-je progresser sur cet AC ?'|trans, answer: ac.plan_action ?? null }
+            ] } only %}
+        </section>
+    </div>
+</details>

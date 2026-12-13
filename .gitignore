@@ -9,4 +9,5 @@
 /public/bundles/
 /var/
 /vendor/
+/e/*
 ###< symfony/framework-bundle ###

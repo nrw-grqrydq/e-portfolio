@@ -1,0 +1,18 @@
+{% extends 'portail/rt.html.twig' %}
+
+
+{% set acs = {
+    'AC11.03': {
+        ressource: "R1.01b, R1.02, R1.03",
+        preuves: [
+            { image: 'r103.png' },
+            { image: 'r103b.jpg' },
+        ],
+        experience: "J’ai configuré un switch Cisco 2960x (R1.03).",
+        sentiments: "J’ai trouvé cette activité facile du début à la fin.",
+        evaluation: "J’ai réussi à configurer le switch et l’adressage IP. Le ping passe entre PC 1 et PC 2, et PC 3 reste bien isolé.",
+        analyse: "J’ai utilisé les VLAN pour séparer les utilisateurs de la direction, et la commande ping pour vérifier le résultat. PC 1 et PC 2 communiquent parce qu’ils sont dans le même VLAN, pas PC 3.",
+        conclusion: "Je sais découper un réseau local en VLAN et tester chaque étape avant de passer à la suivante.",
+        plan_action: "Entraînement sur Cisco Packet Tracer avec d’autres équipements.",
+    },
+} %}

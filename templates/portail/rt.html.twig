@@ -1,0 +1,42 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ title|trans }} | KOT Donovan{% endblock %}
+
+{% block body %}
+    <div class="accent-{{ competence.id }}">
+        <a class="action" href="{{ path('app_competences') }}">
+            <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 8H2m6-6L2 8l6 6"/>
+            </svg>
+            {{ 'Toutes mes compétences'|trans }}
+        </a>
+        <header class="page-header">
+            <h1>{{ competence.titre|trans }}</h1>
+        </header>
+
+        <section class="page-section" aria-labelledby="outcomes-title">
+            <h2 id="outcomes-title">{{ 'Apprentissages critiques'|trans }}</h2>
+            <div class="accordion accordion-flush">
+                {% for code, ac in competence.documented %}
+                    {% include 'portail/_ac.html.twig' with { code: code, ac: ac|merge(acs[code] ?? {}) } only %}
+                {% endfor %}
+            </div>
+        </section>
+
+        <nav class="page-section" aria-labelledby="other-skills-title">
+            <h2 id="other-skills-title">{{ 'Mes autres compétences'|trans }}</h2>
+            <ul class="other-skills">
+                {% for autre in competences|filter(c => c.id != competence.id) %}
+                    <li class="accent-{{ autre.id }}">
+                        <a class="action" href="{{ path('app_' ~ autre.id) }}">{{ autre.titre|trans }}</a>
+                    </li>
+                {% endfor %}
+            </ul>
+        </nav>
+    </div>
+{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+    <script type="module" src="{{ asset('outcomes.js') }}"></script>
+{% endblock %}
