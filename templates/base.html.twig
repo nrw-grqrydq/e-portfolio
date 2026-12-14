@@ -4,7 +4,6 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>{% block title %}KOT Donovan — Portfolio{% endblock %}</title>
-        <meta name="description" content="{{ "Étudiant en première année de BUT Réseaux & Télécommunications à l'IUT de Roanne, passionné par la cybersécurité et le développement."|trans }}">
         <meta name="theme-color" content="#1b1b32">
 
         {% block stylesheets %}
@@ -56,12 +55,13 @@
                             >{{ 'Compétences'|trans }}</a>
                         </li>
                     </ul>
-                    {% include '_langue.html.twig' %}
+                    {# Langue #}
                 </div>
             </nav>
 
             <main id="main-content" class="container" tabindex="-1">
                 {% block body %}{% endblock %}
+                {# Toute les pages #}
             </main>
 
             <footer class="site-footer">

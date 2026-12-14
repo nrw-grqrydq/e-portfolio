@@ -1,14 +1,5 @@
 {% extends 'portail/rt.html.twig' %}
 
-{#
-    Textes de la compétence RT2. Un texte vide ("") affiche sa question guide.
-    Dans un texte : guillemets « », et un retour à la ligne commence un nouveau paragraphe.
-
-    Pour documenter un autre AC :
-    1. copier le bloc d’un AC ci-dessous et changer son code ;
-    2. lui donner une auto-évaluation de 1 à 4 dans getCompetences(), dans PortailController.php.
-    Les images des preuves sont dans public/images/portfolio/.
-#}
 {% set acs = {
     'AC12.01': {
         ressource: "R1.03, R1.04, R1.13, R1.14",
@@ -16,9 +7,9 @@
             { image: 'r104.png' },
         ],
         experience: "Capture de l’analyse FFT sur un oscilloscope (R1.04).",
-        sentiments: "J’ai trouvé la FFT un peu abstraite au début, puis plus claire une fois le spectre affiché à l’écran.",
-        evaluation: "J’ai réussi à afficher le spectre et à en faire une capture. Trouver les bons réglages d’échelle et de zoom m’a pris plus de temps.",
-        analyse: "L’oscilloscope montre d’habitude la tension en fonction du temps. La FFT montre les fréquences qui composent le signal, et chaque raie correspond à une fréquence. Avec 250 Hz par carreau, je peux lire la position de chaque raie. La fenêtre de Hanning aide à bien les séparer.",
+        sentiments: "J’ai trouvé l'analyse spectrale un peu abstraite au début, puis plus claire une fois affiché à l’écran.",
+        evaluation: "J’ai réussi à afficher le spectre et à en faire une capture.",
+        analyse: "L’oscilloscope montre d’habitude la tension en fonction du temps. La FFT montre les fréquences qui composent le signal, et chaque raie correspond à une fréquence.",
         conclusion: "Je sais afficher le spectre d’un signal et y lire des fréquences.",
         plan_action: "M’améliorer en mathématiques.",
     },
